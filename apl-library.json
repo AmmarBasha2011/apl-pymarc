@@ -1,0 +1,20 @@
+{
+  "name": "pymarc",
+  "package": "pymarc",
+  "version": "1.0.0",
+  "title": "مكتبة pymarc للغة APL",
+  "description": "مكتبة pymarc للغة APL. كلمات عربية للغة APL تلف حزمة pymarc.",
+  "entry": "pymarc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymarc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymarc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymarc"
+}
